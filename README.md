@@ -165,10 +165,3 @@ ShopEase/
 
 ---
 
-## Lab 09 checklist
-
-- [x] Users table with hashed passwords and one seed user per role
-- [x] Registration with validation and duplicate checks (Customer Active, Shop Owner Pending)
-- [x] Parameterized login, 3-attempt limit, Pending/Suspended messages
-- [x] Abstract `User` class, polymorphic dashboards, `Session`, logout
-- [x] Super Admin screen (search, filter, approve, suspend) and SQL injection demo

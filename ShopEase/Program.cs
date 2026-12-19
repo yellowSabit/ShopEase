@@ -18,7 +18,7 @@ namespace ShopEase
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new InjectionForm());
+            Application.Run(new LoginForm());
         }
     }
 }

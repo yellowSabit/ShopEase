@@ -152,13 +152,15 @@ ShopEase/
 ├── README.md
 ├── schema.sql
 ├── screenshots/
-├── Program.cs
-├── App.config
-├── Data/        DbHelper, UserRepository
-├── Models/      User (abstract), SuperAdmin, ShopOwner, Customer
-├── Utils/       PasswordHasher, Session
-└── Forms/       LoginForm, RegisterForm, SuperAdminForm,
-                 ShopOwnerForm, CustomerForm, InjectionForm
+├── ShopEase.slnx
+└── ShopEase/
+    ├── Program.cs
+    ├── App.config
+    ├── Data/      DbHelper, UserRepository
+    ├── Models/    User (abstract), SuperAdmin, ShopOwner, Customer
+    ├── Utils/     PasswordHasher, Session, Validator
+    └── Forms/     LoginForm, RegisterForm, SuperAdminForm,
+                   ShopOwnerForm, CustomerForm, InjectionForm
 ```
 
 ---

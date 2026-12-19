@@ -1,6 +1,6 @@
 # ShopEase: Login, Registration, Roles and Security
 
-A Windows Forms application (C# and SQL Server) that implements a secure sign-in system with three roles: **Super Admin**, **Shop Owner** and **Customer**. Built for **Lab 09** of CSC 2210 (Object Oriented Programming 2), AIUB.
+A Windows Forms application (C# and SQL Server) that implements a secure sign-in system with three roles: **Super Admin**, **Shop Owner** and **Customer**.
 
 | | |
 |---|---|
@@ -8,7 +8,7 @@ A Windows Forms application (C# and SQL Server) that implements a secure sign-in
 | **ID** | 25-63865-3 |
 | **Course / Section** | CSC 2210 OOP2, Section P |
 | **Semester** | Fall 2026-2027 |
-| **Tech** | C# (.NET WinForms), SQL Server (Express), ADO.NET |
+| **Tech** | C# (.NET WinForms), SQL Server (Express)|
 
 ---
 
